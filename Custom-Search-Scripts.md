@@ -1,3 +1,6 @@
+Create a new user preference to your name (or system=true):
+Name: devops_code_search_script_CUSTOM_POSTFIX
+Description: Label which appears in the Search Page
 ```javascript
 (function (action, params, table, context) {
 
