@@ -1,6 +1,9 @@
 Create a new user preference to your name (or system=true):
 Name: devops_code_search_script_CUSTOM_POSTFIX
 Description: Label which appears in the Search Page
+Note: The custom postfix is unused except for ordering purposes
+
+#Example: Search Tasks by Short Description
 ```javascript
 (function (action, params, table, context) {
 
