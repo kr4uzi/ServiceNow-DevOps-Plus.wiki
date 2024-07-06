@@ -115,3 +115,9 @@ Create a new user preference to your name (or system=true if you want to share i
 
 })(action, params, table, context);
 ```
+
+## Show Version History
+On all application files (sys_metadata) you will have a related list that allows you to revert/compare.\
+Note: The related link will only be shown if the OOTB "Versions" related list is not shown.\
+<img width="512" alt="image" src="https://github.com/kr4uzi/ServiceNow-DevOps-Plus/assets/5402583/e309e151-1166-44ac-b731-0d4eed09094b">
+
